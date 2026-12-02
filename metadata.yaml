@@ -1,0 +1,5 @@
+homepage: "https://github.com/mbaersch/mouseflow-tag"
+documentation: "https://github.com/mbaersch/mouseflow-tag#readme"
+versions:
+  - sha: f5fe81641c299982a29200e75bac3b9ad960b5a0
+    changeNotes: Initial release.
