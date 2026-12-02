@@ -99,8 +99,13 @@ object*, the template reads `ecommerce` from the dataLayer:
 | `order_id` | `transaction_id` (order-placed only) |
 | `products[]` | `items[]`: `item_id` → `product_id`, `item_name` → `name`, `price`, `quantity`, `item_category` → `category`, `item_brand` → `brand`, `discount × quantity` → `discount`; optionally `item_id` → `sku` |
 
-Each field in the tag overrides the GA4 value. GA4 has no checkout ID, so **Checkout ID is always
-required**; it links `checkout-started` and `order-placed` and must have the same value in both events.
+Each field in the tag overrides the GA4 value.
+
+**Checkout ID** is required by Mouseflow for both event types and is a mandatory field of the tag. It links
+`checkout-started` and `order-placed` and must have the same value in both events. GA4 has no
+such ID, and the template deliberately does not create or store one. Use a value your shop already
+provides (e.g. a cart or checkout ID in the dataLayer). If you persist an ID in the browser yourself
+(cookie, sessionStorage), take this into account in your consent management.
 
 Validation: required fields (`checkout_id`, `order_id` for order-placed, `currency` as a 3-letter ISO code,
 `total`, `revenue`) must be present, otherwise the event is not sent and the tag fails. Amounts are

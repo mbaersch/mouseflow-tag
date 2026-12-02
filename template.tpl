@@ -682,7 +682,12 @@ ___TEMPLATE_PARAMETERS___
             "displayName": "Checkout ID",
             "simpleValueType": true,
             "valueHint": "{{Checkout ID}}",
-            "help": "Required. Links checkout-started and order-placed, so both need the same value."
+            "help": "Required by Mouseflow. Links checkout-started and order-placed, so both events need the same value. The template does not create or store this ID: use a value your shop already provides, e.g. a cart or checkout ID in the dataLayer. If you persist an ID in the browser yourself (cookie, sessionStorage), consider this in your consent management.",
+            "valueValidators": [
+              {
+                "type": "NON_EMPTY"
+              }
+            ]
           },
           {
             "type": "TEXT",
