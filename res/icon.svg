@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" rx="44" fill="#ffffff"/>
+  <g transform="translate(112 112) rotate(-28) translate(-70 -90)">
+    <path d="M70 0 C 90 50, 115 120, 140 180 C 110 160, 90 150, 70 140 C 50 150, 30 160, 0 180 C 25 120, 50 50, 70 0 Z" fill="#1a6ce8"/>
+  </g>
+  <rect x="122" y="168" width="118" height="64" rx="16" fill="#0e2a52"/>
+  <text x="181" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="44" fill="#ffffff" letter-spacing="2">API</text>
+</svg>

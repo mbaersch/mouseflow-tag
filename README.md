@@ -10,7 +10,7 @@ An **unofficial** Google Tag Manager tag template for [Mouseflow](https://mousef
 
 This template is not affiliated with or supported by Mouseflow.
 
-![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-beta-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/mouseflow-tag) ![License](https://img.shields.io/github/license/mbaersch/mouseflow-tag)
+![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/mouseflow-tag) ![License](https://img.shields.io/github/license/mbaersch/mouseflow-tag)
 
 ---
 
@@ -90,8 +90,12 @@ are sent with the next execution of this template.
 ### Revenue events
 
 `checkout-started` and `order-placed` according to the
-[Mouseflow docs](https://js-api-docs.mouseflow.com/#revenue-events). With the data source *GA4 ecommerce
-object*, the template reads `ecommerce` from the dataLayer:
+[Mouseflow docs](https://js-api-docs.mouseflow.com/#revenue-events). The event type *From event name*
+(default) lets one tag handle both GA4 events: it reads the current dataLayer `event` and sends
+`checkout-started` for `begin_checkout` and `order-placed` for `purchase`. Any other event name fails the
+tag, so fire it only on these two events.
+
+With the data source *GA4 ecommerce object*, the template reads `ecommerce` from the dataLayer:
 
 | Mouseflow | GA4 |
 |---|---|
@@ -125,7 +129,7 @@ Invalid input (e.g. a non-integer friction score or an incomplete revenue event)
 ## Related templates
 
 Session or playback data for other tools (e.g. the Mouseflow playback URL as a GA4 parameter) is not part
-of this tag. See the variable template
+of this tag. In case you need this, I suggest using the variable template
 [Mouseflow Session Playback URL](https://github.com/Jude-Nwachukwu/mouseflow-session-playback-url-gtm) by
 Jude Nwachukwu ([gallery](https://tagmanager.google.com/gallery/#/owners/Jude-Nwachukwu/templates/mouseflow-session-playback-url-gtm)).
 
@@ -136,7 +140,7 @@ Jude Nwachukwu ([gallery](https://tagmanager.google.com/gallery/#/owners/Jude-Nw
 | Injects scripts | `https://cdn.mouseflow.com/projects/*` |
 | Accesses global variables | `_mfq` (read/write/execute), `mouseflowCrossDomainSupport`, `mouseflowHref`, `mouseflowRegisterSubmitTimeout` (write), `mouseflow.isRecording`, `.start`, `.stop`, `.stopSession`, `.pageNotFound`, `.addCustomEvent` (execute) |
 | Accesses consent state | read only, standard consent types |
-| Reads data layer | `ecommerce` |
+| Reads data layer | `ecommerce`, `event` |
 | Accesses template storage | loading state, consent state and buffered calls per page |
 | Logs to console | debug mode only |
 
@@ -147,7 +151,7 @@ tests*). For quick local checks of the template logic there is a Node runner wit
 the sandbox APIs:
 
 ```bash
-node dev/run-tests.js            # VERBOSE=1 also prints the logToConsole output
+node res/run-tests.js            # VERBOSE=1 also prints the logToConsole output
 ```
 
 It does not replace the test run in GTM: the real sandbox, permissions and API behavior are only checked

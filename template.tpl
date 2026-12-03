@@ -9,21 +9,22 @@ Google may provide), as modified from time to time.
 ___INFO___
 
 {
-  "type": "TAG",
-  "id": "cvt_temp_public_id",
-  "version": 1,
+  "displayName": "Mouseflow API (unofficial)",
+  "description": "",
   "securityGroups": [],
-  "displayName": "Mouseflow [unofficial]",
+  "id": "cvt_temp_public_id",
   "categories": [
     "HEAT_MAP",
     "SESSION_RECORDING",
     "ANALYTICS"
   ],
+  "type": "TAG",
+  "version": 1,
   "brand": {
-    "id": "brand_dummy",
-    "displayName": "Mouseflow [unofficial]"
+    "displayName": "mbaersch",
+    "id": "mbaersch",
+    "thumbnail": "data:image/png;base64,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\u003d\u003d"
   },
-  "description": "Unofficial Mouseflow tag: loads the tracking script with optional consent check and settings, and sends virtual pageviews, tags, variables, identify, friction, form events, recording control and revenue events via the Mouseflow JS API.",
   "containerContexts": [
     "WEB"
   ]
@@ -36,10 +37,10 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "CHECKBOX",
     "name": "initEnabled",
-    "checkboxText": "Initialize Mouseflow (load the tracking script)",
+    "checkboxText": "Initialize Mouseflow (load tracking script)",
     "simpleValueType": true,
     "defaultValue": false,
-    "help": "Replaces the built-in Mouseflow tag. Fire it once per page, e.g. on 'Initialization - All Pages'. Firing it again is safe: the script is only loaded once."
+    "help": "Replaces the built-in Mouseflow tag. Fire it once per page, e.g. on \u0027Initialization - All Pages\u0027. Firing it again is safe: the script is only loaded once."
   },
   {
     "type": "GROUP",
@@ -53,7 +54,7 @@ ___TEMPLATE_PARAMETERS___
         "displayName": "Website ID",
         "simpleValueType": true,
         "valueHint": "e.g. 0a1b2c3d-4e5f-6789-abcd-ef0123456789",
-        "help": "Found in the Mouseflow tracking code: cdn.mouseflow.com/projects/<b>WEBSITE-ID</b>.js",
+        "help": "Found in the Mouseflow tracking code: cdn.mouseflow.com/projects/\u003cb\u003eWEBSITE-ID\u003c/b\u003e.js",
         "valueValidators": [
           {
             "type": "NON_EMPTY"
@@ -81,7 +82,7 @@ ___TEMPLATE_PARAMETERS___
             "radioItems": [
               {
                 "value": "none",
-                "displayValue": "None (consent is handled by triggers or GTM's built-in consent checks)"
+                "displayValue": "None (consent is handled by triggers or GTM\u0027s built-in consent checks)"
               },
               {
                 "value": "gcm",
@@ -94,7 +95,7 @@ ___TEMPLATE_PARAMETERS___
             ],
             "simpleValueType": true,
             "defaultValue": "none",
-            "help": "Mouseflow has no consent mode of its own. Without consent the tracking script is not loaded at all; commands are kept in the _mfq queue and are only sent once consent is granted on the same page."
+            "help": "Mouseflow has no consent mode. Without consent the tracking script is not loaded at all; commands are kept in _mfq queue and are only sent once consent is granted on the same page."
           },
           {
             "type": "SELECT",
@@ -148,7 +149,7 @@ ___TEMPLATE_PARAMETERS___
             "displayName": "Consent granted",
             "simpleValueType": true,
             "valueHint": "{{Mouseflow Consent}}",
-            "help": "Treated as granted for true, 1, \"true\", \"granted\" or \"yes\". To react to a later consent decision, fire this tag again (e.g. on the CMP's consent event).",
+            "help": "Treated as granted for true, 1, \"true\", \"granted\" or \"yes\". To react to a later consent decision, fire this tag again (e.g. on CMP\u0027s consent event).",
             "valueValidators": [
               {
                 "type": "NON_EMPTY"
@@ -191,15 +192,15 @@ ___TEMPLATE_PARAMETERS___
             "checkboxText": "Disable auto-start",
             "simpleValueType": true,
             "defaultValue": false,
-            "help": "config autoStart = false. Recording then needs an action 'Start recording'."
+            "help": "config autoStart \u003d false. Recording then needs an action \u0027Start recording\u0027."
           },
           {
             "type": "TEXT",
             "name": "virtualPath",
-            "displayName": "Virtual path of the first pageview",
+            "displayName": "Virtual path of first pageview",
             "simpleValueType": true,
             "valueHint": "/virtual/path",
-            "help": "config path. Overrides location.pathname for the first pageview. Use the action 'Virtual pageview' for later pageviews."
+            "help": "config path. Overrides location.pathname for the first pageview. Use the action \u0027Virtual pageview\u0027 for later pageviews."
           },
           {
             "type": "TEXT",
@@ -220,15 +221,15 @@ ___TEMPLATE_PARAMETERS___
             "checkboxText": "Disable auto-tagging",
             "simpleValueType": true,
             "defaultValue": false,
-            "help": "config autoTagging = false"
+            "help": "config autoTagging \u003d false"
           },
           {
             "type": "CHECKBOX",
             "name": "honorDoNotTrack",
-            "checkboxText": "Do not record visitors with 'Do Not Track' enabled",
+            "checkboxText": "Do not record visitors with \u0027Do Not Track\u0027 enabled",
             "simpleValueType": true,
             "defaultValue": false,
-            "help": "config honorDoNotTrack = true"
+            "help": "config honorDoNotTrack \u003d true"
           },
           {
             "type": "CHECKBOX",
@@ -236,7 +237,7 @@ ___TEMPLATE_PARAMETERS___
             "checkboxText": "Disable dead-click detection",
             "simpleValueType": true,
             "defaultValue": false,
-            "help": "config enableDeadClick = false"
+            "help": "config enableDeadClick \u003d false"
           },
           {
             "type": "SIMPLE_TABLE",
@@ -259,7 +260,7 @@ ___TEMPLATE_PARAMETERS___
             "checkboxText": "Enable cross-domain recording",
             "simpleValueType": true,
             "defaultValue": false,
-            "help": "window.mouseflowCrossDomainSupport = true. All domains must be added in the Mouseflow settings and use the same tracking code."
+            "help": "window.mouseflowCrossDomainSupport \u003d true. All domains must be added in the Mouseflow settings and use the same tracking code."
           },
           {
             "type": "TEXT",
@@ -397,7 +398,7 @@ ___TEMPLATE_PARAMETERS___
             "type": "EQUALS"
           }
         ],
-        "help": "'Keep first value' sends \"session\", false: the variable is not overwritten later in the same session."
+        "help": "\u0027Keep first value\u0027 sends \"session\", false: the variable is not overwritten later in the same session."
       },
       {
         "type": "CHECKBOX",
@@ -633,6 +634,10 @@ ___TEMPLATE_PARAMETERS___
             "macrosInSelect": false,
             "selectItems": [
               {
+                "value": "event",
+                "displayValue": "From event name (begin_checkout / purchase)"
+              },
+              {
                 "value": "checkout-started",
                 "displayValue": "checkout-started"
               },
@@ -642,7 +647,8 @@ ___TEMPLATE_PARAMETERS___
               }
             ],
             "simpleValueType": true,
-            "defaultValue": "order-placed"
+            "defaultValue": "event",
+            "help": "\u0027From event name\u0027 reads current dataLayer event: begin_checkout sends checkout-started, purchase sends order-placed. Any other event fails, so fire it only on these two events."
           },
           {
             "type": "RADIO",
@@ -651,7 +657,7 @@ ___TEMPLATE_PARAMETERS___
             "radioItems": [
               {
                 "value": "ga4",
-                "displayValue": "GA4 ecommerce object from the dataLayer, overridden by the fields below"
+                "displayValue": "GA4 ecommerce object from dataLayer, overridden by the fields below"
               },
               {
                 "value": "manual",
@@ -699,8 +705,8 @@ ___TEMPLATE_PARAMETERS___
             "enablingConditions": [
               {
                 "paramName": "revenueType",
-                "paramValue": "order-placed",
-                "type": "EQUALS"
+                "paramValue": "checkout-started",
+                "type": "NOT_EQUALS"
               }
             ]
           },
@@ -735,8 +741,8 @@ ___TEMPLATE_PARAMETERS___
             "enablingConditions": [
               {
                 "paramName": "revenueType",
-                "paramValue": "order-placed",
-                "type": "EQUALS"
+                "paramValue": "checkout-started",
+                "type": "NOT_EQUALS"
               }
             ]
           },
@@ -768,8 +774,8 @@ ___TEMPLATE_PARAMETERS___
             "enablingConditions": [
               {
                 "paramName": "revenueType",
-                "paramValue": "order-placed",
-                "type": "EQUALS"
+                "paramValue": "checkout-started",
+                "type": "NOT_EQUALS"
               }
             ]
           },
@@ -779,7 +785,7 @@ ___TEMPLATE_PARAMETERS___
             "displayName": "Products",
             "simpleValueType": true,
             "valueHint": "{{Mouseflow Products}}",
-            "help": "Array of objects with product_id, name, price (required) and quantity, sku, category, brand, discount, or the same array as JSON text. Max. 100 items. Replaces the GA4 items."
+            "help": "Array of objects with product_id, name, price (required) and quantity, sku, category, brand, discount, or the same array as JSON text. Max. 100 items. Replaces GA4 items."
           }
         ],
         "enablingConditions": [
@@ -791,7 +797,7 @@ ___TEMPLATE_PARAMETERS___
         ]
       }
     ],
-    "help": "Actions run in this order: virtual pageview, variables, tags, identify, friction, form event, start, 404, revenue, pause/end. Calls on the mouseflow object are buffered until the tracking script has loaded."
+    "help": "Actions run in this order: virtual pageview, variables, tags, identify, friction, form event, start, 404, revenue, pause/end. Calls on mouseflow object are buffered until tracking script has loaded."
   }
 ]
 
@@ -819,9 +825,6 @@ const mfq = createQueue('_mfq');
 const LOG_PREFIX = '[Mouseflow tag]';
 const MAX_PRODUCTS = 100;
 
-// templateStorage is shared by all tags built from this template on the same
-// page. It keeps the loading state, the consent state and the buffer for
-// direct calls on the mouseflow object across tag executions.
 const KEY_CONFIGURED = 'configured';
 const KEY_LOADED = 'loaded';
 const KEY_LISTENER = 'consentListener';
@@ -894,10 +897,10 @@ function isUpperCaseIsoCode(s) {
   return true;
 }
 
-/* ---------- direct calls on the mouseflow object ---------- */
+/* ---------- direct calls on mouseflow object ---------- */
 
-// The mouseflow object only exists after the tracking script has loaded.
-// Calls are buffered until then and replayed by drainPendingCalls().
+// mouseflow object only exists after tracking script has loaded.
+// buffer calls until then
 function isMouseflowReady() {
   if (templateStorage.getItem(KEY_STOPPED)) return false;
   if (templateStorage.getItem(KEY_LOADED)) return true;
@@ -989,8 +992,8 @@ function scriptUrl() {
     encodeUriComponent(str(data.websiteId).trim()) + '.js';
 }
 
-// Loads the tracking script, or restarts recording after consent was revoked
-// and granted again on the same page. done(success) is optional.
+// Loads tracking script, or restarts recording after consent was revoked
+// and granted again on same page. 
 function loadOrResume(done) {
   if (templateStorage.getItem(KEY_STOPPED)) {
     templateStorage.setItem(KEY_STOPPED, false);
@@ -1003,8 +1006,7 @@ function loadOrResume(done) {
     return;
   }
   const url = scriptUrl();
-  // The cache token makes sure the script is only injected once per page;
-  // later calls just get their callbacks once loading has finished.
+  // cache token ensures injection only once per page
   injectScript(url, function () {
     if (!templateStorage.getItem(KEY_LOADED)) log('tracking script loaded', url);
     templateStorage.setItem(KEY_LOADED, true);
@@ -1092,8 +1094,18 @@ function cleanProduct(p, index) {
   return product;
 }
 
+function resolveRevenueType() {
+  if (data.revenueType !== 'event') return data.revenueType;
+  const eventName = copyFromDataLayer('event');
+  if (eventName === 'begin_checkout') return 'checkout-started';
+  if (eventName === 'purchase') return 'order-placed';
+  fail('revenue event not sent: event name must be begin_checkout or purchase', eventName);
+  return undefined;
+}
+
 function buildRevenueEvent() {
-  const type = data.revenueType;
+  const type = resolveRevenueType();
+  if (!type) return undefined;
   const isOrder = type === 'order-placed';
   const ev = { type: type };
   let products;
@@ -1119,11 +1131,11 @@ function buildRevenueEvent() {
         if (discountSum > 0) ev.discount = discountSum;
       }
     } else {
-      log('no GA4 ecommerce object found in the dataLayer');
+      log('no GA4 ecommerce object found in dataLayer');
     }
   }
 
-  // Explicit fields always override values taken from the dataLayer.
+  // Explicit fields override values from dataLayer.
   if (isSet(data.checkoutId)) ev.checkout_id = data.checkoutId;
   if (isSet(data.currency)) ev.currency = data.currency;
   if (isSet(data.total)) ev.total = data.total;
@@ -1141,7 +1153,7 @@ function buildRevenueEvent() {
     if (!products) fail('Products is not an array or valid JSON array', data.products);
   }
 
-  // Validation and normalization according to the Mouseflow JS API docs
+  // Validation & normalization 
   const result = { type: type };
   const missing = [];
   ['checkout_id'].concat(isOrder ? ['order_id'] : []).forEach(function (key) {
@@ -1392,7 +1404,7 @@ ___WEB_PERMISSIONS___
                   },
                   {
                     "type": 8,
-                    "boolean": false
+                    "boolean": true
                   },
                   {
                     "type": 8,
@@ -1509,7 +1521,7 @@ ___WEB_PERMISSIONS___
                   },
                   {
                     "type": 8,
-                    "boolean": false
+                    "boolean": true
                   },
                   {
                     "type": 8,
@@ -2013,6 +2025,10 @@ ___WEB_PERMISSIONS___
               {
                 "type": 1,
                 "string": "ecommerce"
+              },
+              {
+                "type": 1,
+                "string": "event"
               }
             ]
           }
@@ -2043,7 +2059,7 @@ ___WEB_PERMISSIONS___
 ___TESTS___
 
 scenarios:
-- name: Init loads the script after the config and reports success
+- name: Init loads script after config
   code: |-
     runCode(initData);
 
@@ -2057,7 +2073,7 @@ scenarios:
     assertApi('setInWindow').wasCalledWith('mouseflowCrossDomainSupport', true, true);
     assertApi('gtmOnSuccess').wasCalled();
     assertApi('gtmOnFailure').wasNotCalled();
-- name: Init reports failure if the script cannot be loaded
+- name: Init reports failure if script cannot be loaded
   code: |-
     mock('injectScript', function (url, onSuccess, onFailure) {
       onFailure();
@@ -2067,7 +2083,7 @@ scenarios:
 
     assertApi('gtmOnFailure').wasCalled();
     assertApi('gtmOnSuccess').wasNotCalled();
-- name: GCM without consent does not load the script
+- name: GCM without consent does not load script
   code: |-
     initData.consentMode = 'gcm';
     initData.gcmConsentType = 'analytics_storage';
@@ -2080,7 +2096,7 @@ scenarios:
     assertThat(injected).isEqualTo([]);
     assertApi('addConsentListener').wasCalled();
     assertApi('gtmOnSuccess').wasCalled();
-- name: GCM consent granted later loads the script via the listener
+- name: GCM consent granted later loads script
   code: |-
     initData.consentMode = 'gcm';
     initData.gcmConsentType = 'analytics_storage';
@@ -2097,7 +2113,7 @@ scenarios:
 
     listener('analytics_storage', true);
     assertThat(injected).isEqualTo(['https://cdn.mouseflow.com/projects/abc-123.js']);
-- name: Manual consent "granted" loads the script
+- name: Manual consent granted loads script
   code: |-
     initData.consentMode = 'manual';
     initData.manualConsent = 'granted';
@@ -2105,16 +2121,16 @@ scenarios:
     runCode(initData);
 
     assertThat(injected).isEqualTo(['https://cdn.mouseflow.com/projects/abc-123.js']);
-- name: Manual consent "false" does not load the script
-  code: |-
-    initData.consentMode = 'manual';
+- name: Manual consent false does not load script
+  code: |2-
+      initData.consentMode = 'manual';
     initData.manualConsent = 'false';
 
     runCode(initData);
 
     assertThat(injected).isEqualTo([]);
     assertApi('gtmOnSuccess').wasCalled();
-- name: Queue actions run in the documented order
+- name: Queue actions run in documented order
   code: |-
     runCode({
       pageviewEnabled: true,
@@ -2143,26 +2159,26 @@ scenarios:
       ['formSubmitFailure', '#contact']
     ]);
     assertApi('gtmOnSuccess').wasCalled();
-- name: Invalid friction score fails the tag
+- name: Invalid friction score fails
   code: |-
     runCode({frictionEnabled: true, frictionScore: '2.5', frictionName: 'x'});
 
     assertThat(pushes).isEqualTo([]);
     assertApi('gtmOnFailure').wasCalled();
-- name: Direct calls are buffered while Mouseflow is not loaded
+- name: Direct calls are buffered correctly
   code: |-
     runCode({notFoundEnabled: true});
 
     assertThat(directCalls).isEqualTo([]);
     assertApi('gtmOnSuccess').wasCalled();
-- name: Direct calls run immediately when Mouseflow is loaded
+- name: Direct calls run immediately loaded
   code: |-
     mouseflowLoaded = true;
 
     runCode({notFoundEnabled: true, recordingControlEnabled: true, recordingCommand: 'stopSession'});
 
     assertThat(directCalls).isEqualTo([['mouseflow.pageNotFound'], ['mouseflow.stopSession']]);
-- name: Revenue event from GA4 ecommerce data
+- name: Revenue from GA4 ecom
   code: |-
     mouseflowLoaded = true;
     mock('copyFromDataLayer', function (key) {
@@ -2200,9 +2216,9 @@ scenarios:
       affiliation: 'Shop',
       products: [{product_id: 'P1', name: 'Widget', price: 49.99, quantity: 2, brand: 'Acme', discount: 5}]
     }]]);
-    // the item without item_id is skipped and reported
+    // item without item_id is skipped and reported
     assertApi('gtmOnFailure').wasCalled();
-- name: Revenue event without checkout ID is not sent
+- name: Reject revenue without checkout ID
   code: |-
     mouseflowLoaded = true;
 
@@ -2217,7 +2233,7 @@ scenarios:
 
     assertThat(directCalls).isEqualTo([]);
     assertApi('gtmOnFailure').wasCalled();
-- name: Manual revenue event with products as JSON text
+- name: Manual revenue with products as JSON
   code: |-
     mouseflowLoaded = true;
 
@@ -2241,7 +2257,7 @@ scenarios:
       products: [{product_id: 'A', name: 'Alpha', price: 10, quantity: 1}]
     }]]);
     assertApi('gtmOnSuccess').wasCalled();
-- name: Buffered direct calls are sent once the script has loaded
+- name: Buffered direct calls are sent when script loaded
   code: |-
     initData.notFoundEnabled = true;
 
@@ -2249,7 +2265,7 @@ scenarios:
 
     assertThat(directCalls).isEqualTo([['mouseflow.pageNotFound']]);
     assertApi('gtmOnSuccess').wasCalled();
-- name: Revoked consent ends the recording, granted again restarts it
+- name: Revoked consent ends recording, granted restarts
   code: |-
     initData.consentMode = 'gcm';
     initData.gcmConsentType = 'analytics_storage';
@@ -2273,6 +2289,47 @@ scenarios:
       ['mouseflow.start'],
       ['mouseflow.pageNotFound']
     ]);
+- name: Revenue type from event name
+  code: |-
+    mouseflowLoaded = true;
+    let eventName = 'begin_checkout';
+    mock('copyFromDataLayer', function (key) {
+      if (key === 'event') return eventName;
+      return {transaction_id: 'T-9', currency: 'EUR', value: 50, items: []};
+    });
+    const tagData = {
+      revenueEnabled: true,
+      revenueType: 'event',
+      revenueSource: 'ga4',
+      checkoutId: 'C-9'
+    };
+
+    runCode(tagData);
+    eventName = 'purchase';
+    runCode(tagData);
+
+    assertThat(directCalls).isEqualTo([
+      ['mouseflow.addCustomEvent', {type: 'checkout-started', checkout_id: 'C-9', currency: 'EUR', total: 50, revenue: 50}],
+      ['mouseflow.addCustomEvent', {type: 'order-placed', checkout_id: 'C-9', order_id: 'T-9', currency: 'EUR', total: 50, revenue: 50}]
+    ]);
+    assertApi('gtmOnFailure').wasNotCalled();
+- name: Revenue type from unknown event name fails
+  code: |-
+    mouseflowLoaded = true;
+    mock('copyFromDataLayer', function (key) {
+      if (key === 'event') return 'add_to_cart';
+      return {currency: 'EUR', value: 50};
+    });
+
+    runCode({
+      revenueEnabled: true,
+      revenueType: 'event',
+      revenueSource: 'ga4',
+      checkoutId: 'C-9'
+    });
+
+    assertThat(directCalls).isEqualTo([]);
+    assertApi('gtmOnFailure').wasCalled();
 setup: |-
   // templateStorage is shared per page; every scenario starts without state
   const templateStorage = require('templateStorage');
@@ -2316,4 +2373,6 @@ setup: |-
 
 ___NOTES___
 
-Source: https://github.com/mbaersch/mouseflow-tag
+Created on 2.12.2026, 22:12:42
+
+

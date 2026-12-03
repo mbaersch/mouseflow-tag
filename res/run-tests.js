@@ -3,7 +3,7 @@
 // assertThat, runCode). It checks the template logic only; the real GTM
 // sandbox and permission checks still need the test run in the template editor.
 //
-// Usage: node dev/run-tests.js [template.tpl]   (VERBOSE=1 shows logToConsole)
+// Usage: node res/run-tests.js [template.tpl]   (VERBOSE=1 shows logToConsole)
 const fs = require('fs');
 const path = require('path');
 const util = require('util');
@@ -11,7 +11,7 @@ const util = require('util');
 const tplPath = process.argv[2] || path.join(__dirname, '..', 'template.tpl');
 const sections = {};
 let current = null;
-for (const line of fs.readFileSync(tplPath, 'utf8').split('\n')) {
+for (const line of fs.readFileSync(tplPath, 'utf8').split(/\r?\n/)) {
   const m = line.match(/^___([A-Z_]+)___$/);
   if (m) { current = m[1]; sections[current] = []; continue; }
   if (current) sections[current].push(line);
