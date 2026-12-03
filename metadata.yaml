@@ -1,6 +1,8 @@
 homepage: "https://github.com/mbaersch/mouseflow-tag"
 documentation: "https://github.com/mbaersch/mouseflow-tag#readme"
 versions:
+  - sha: 21214c20f8a216d9032ea32d0f05d3f4b95354ac
+    changeNotes: Revenue event type from event name (begin_checkout / purchase); template icon.
   - sha: 8c004286d8ab92095daaf6c9dab940a06c551a5c
     changeNotes: Checkout ID is a mandatory field; help text on where the value comes from.
   - sha: f5fe81641c299982a29200e75bac3b9ad960b5a0
