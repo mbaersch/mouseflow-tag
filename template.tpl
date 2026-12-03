@@ -10,7 +10,7 @@ ___INFO___
 
 {
   "displayName": "Mouseflow API (unofficial)",
-  "description": "",
+  "description": "Unofficial Mouseflow tag: loads script with optional consent check and settings, sends virtual pageviews, sets tags, variables, events, and revenue. provides recording control using the JS API.",
   "securityGroups": [],
   "id": "cvt_temp_public_id",
   "categories": [
