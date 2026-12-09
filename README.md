@@ -8,6 +8,10 @@ An **unofficial** Google Tag Manager tag template for [Mouseflow](https://mousef
 - **Actions** – virtual pageviews, custom variables, tags, identify, custom friction, 404 friction,
   form events, recording control and revenue events, several of them in one tag
 
+Tags, variables and stars after the visit, e.g. from a CRM workflow through a server container, can be sent
+with the server-side companion template
+[Mouseflow API (unofficial) – Server-side](https://github.com/mbaersch/mouseflow-api-server).
+
 This template is not affiliated with or supported by Mouseflow.
 
 ![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/mouseflow-tag) ![License](https://img.shields.io/github/license/mbaersch/mouseflow-tag)
