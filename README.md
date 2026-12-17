@@ -14,7 +14,7 @@ with the server-side companion template
 
 This template is not affiliated with or supported by Mouseflow.
 
-![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-submitted-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/mouseflow-tag) ![License](https://img.shields.io/github/license/mbaersch/mouseflow-tag)
+[![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-published-green)](https://tagmanager.google.com/gallery/#/owners/mbaersch/templates/mouseflow-tag) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/mouseflow-tag) ![License](https://img.shields.io/github/license/mbaersch/mouseflow-tag)
 
 ---
 
